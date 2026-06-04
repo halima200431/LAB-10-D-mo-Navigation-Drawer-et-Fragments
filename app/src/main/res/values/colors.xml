@@ -1,0 +1,13 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Couleurs principales du thème personnalisé -->
+    <color name="navy_900">#0B1026</color>
+    <color name="navy_700">#111B3D</color>
+    <color name="cyan_400">#22D3EE</color>
+    <color name="mint_400">#34D399</color>
+    <color name="soft_bg">#F4F7FB</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_dark">#1E293B</color>
+    <color name="text_gray">#64748B</color>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menu personnalisé du Navigation Drawer -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home_modern"
+            android:title="Accueil" />
+
+        <item
+            android:id="@+id/nav_stats"
+            android:icon="@drawable/ic_chart_modern"
+            android:title="Statistiques" />
+
+        <item
+            android:id="@+id/nav_modules"
+            android:icon="@drawable/ic_list_modern"
+            android:title="Modules" />
+
+    </group>
+
+</menu>
