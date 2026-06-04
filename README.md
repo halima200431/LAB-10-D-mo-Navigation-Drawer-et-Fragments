@@ -38,6 +38,12 @@ L'application "Smart Campus" permet de naviguer entre différentes sections via 
 - `res/drawable` : Ressources graphiques et formes personnalisées.
 - `res/values` : Couleurs, styles et chaînes de caractères.
 
+## DEMO
+
+
+https://github.com/user-attachments/assets/b4b49608-fa09-4f3e-8f54-4bc8569dc4ac
+
+
 ---
 
 *Développé dans le cadre du cours de développement mobile.*
